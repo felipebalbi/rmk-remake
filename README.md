@@ -10,12 +10,16 @@ Hardware lives in the [REMAKE repository](https://github.com/6mil-labs/remake).
 
 ## Keymap
 
-![REMAKE keymap with all seven layers and tap/hold legends](assets/keymap.svg)
+![Printable REMAKE keymap with centered Base and thumb-grouped layers](assets/keymap.svg)
 
-[Single-page printable cheatsheet](assets/cheatsheet.svg): all seven layers and
-quick reminders on **US Letter, landscape**. Print with **Fit to page** and turn
-off browser headers/footers. The sheet preserves the keymap's colors and physical
-positions, with larger legends and fewer repeated captions for print readability.
+[Open or print the keymap](assets/keymap.svg): all seven layers and
+quick reminders on **US Letter, portrait**. Base is centered above two columns:
+left-thumb layers **Nav / Mouse / Media** on the left, right-thumb layers
+**Num / Sym / Fun** on the right. Both columns run home, inner, then outer thumb.
+The sheet preserves the keymap's colors and physical positions, with larger
+legends for print readability. Print at **100% / Actual size**, with **no extra
+page margins** and browser headers/footers off; the artwork includes a ⅓-inch
+content margin.
 
 This experiment uses [Miryoku's layer structure](https://github.com/manna-harbour/miryoku/tree/master/docs/reference)
 with the existing **QWERTY** alpha layer. A future switch to Graphite is deliberately
