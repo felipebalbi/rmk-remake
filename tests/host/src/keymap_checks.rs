@@ -144,7 +144,7 @@ fn layer_modifiers_stay_on_the_supporting_hand_in_the_existing_home_row_order() 
     for layer in 4..=6 {
         assert_eq!(
             &map.keymap[layer][1][5..],
-            ["No", "RCtrl", "RGui", "RAlt", "RShift"]
+            ["No", "RCtrl", "RGui", "LAlt", "RShift"]
         );
     }
     assert_eq!(
@@ -158,10 +158,25 @@ fn layer_modifiers_stay_on_the_supporting_hand_in_the_existing_home_row_order() 
             "H",
             "MT(J, RCtrl)",
             "MT(K, RGui)",
-            "MT(L, RAlt)",
+            "MT(L, LAlt)",
             "MT(Semicolon, RShift)",
         ]
     );
+}
+
+#[test]
+fn altgr_is_separate_from_home_row_alt_on_both_supporting_hands() {
+    let map = config().keymap().unwrap();
+    assert_eq!(map.keymap[0][2][1], "MT(X, RAlt)");
+    assert_eq!(map.keymap[0][2][8], "MT(Dot, RAlt)");
+    for layer in 1..=3 {
+        assert_eq!(map.keymap[layer][1][1], "LAlt");
+        assert_eq!(map.keymap[layer][2][1], "RAlt");
+    }
+    for layer in 4..=6 {
+        assert_eq!(map.keymap[layer][1][8], "LAlt");
+        assert_eq!(map.keymap[layer][2][8], "RAlt");
+    }
 }
 
 #[test]

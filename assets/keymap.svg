@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="3692" viewBox="0 0 1200 3692" role="img" aria-labelledby="title description">
   <title id="title">REMAKE — all layers</title>
   <desc id="description">36-key REMAKE with Miryoku sublayers, QWERTY and existing home-row mods. Staggered columns and physical thumbs in typing orientation. Hold legends and active-thumb tints; dashes are disabled. Media RGB positions are unbound.</desc>
-  <metadata>keyboard.toml sha256: 50c236001e1a011c3956fbb2d727f86c26b12d005724fe02f1d3a627707cac5a; palette: Modus Operandi, Protesilaos Stavrou, 20261015.953 (6272f81ae3fe); schematic key placement.</metadata>
+  <metadata>keyboard.toml sha256: e3237d60323e681901ceb5891ff3818790fef87e468906922c71ea87b38c56a2; palette: Modus Operandi, Protesilaos Stavrou, 20261015.953 (6272f81ae3fe); schematic key placement.</metadata>
   <style>
 text{font-family:"DejaVu Sans",sans-serif;fill:#000000;text-anchor:middle}
 .binding text{fill:#000000}
@@ -119,8 +119,8 @@ text{font-family:"DejaVu Sans",sans-serif;fill:#000000;text-anchor:middle}
       <text class="main" x="0" y="1" style="font-size:21.0px">K</text>
       <text class="sub" x="0" y="22" style="fill:#003497">hold: GUI</text>
     </g>
-    <g class="binding" data-row="1" data-col="8" data-action="MT(L, RAlt)" transform="translate(1006 364) rotate(0)">
-      <title>Base (1,8): MT(L, RAlt)</title>
+    <g class="binding" data-row="1" data-col="8" data-action="MT(L, LAlt)" transform="translate(1006 364) rotate(0)">
+      <title>Base (1,8): MT(L, LAlt)</title>
       <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#ecedff;stroke:#003497;stroke-width:1.7" />
       <text class="main" x="0" y="1" style="font-size:21.0px">L</text>
       <text class="sub" x="0" y="22" style="fill:#003497">hold: Alt</text>
@@ -136,10 +136,11 @@ text{font-family:"DejaVu Sans",sans-serif;fill:#000000;text-anchor:middle}
       <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
       <text class="main" x="0" y="7" style="font-size:21.0px">Z</text>
     </g>
-    <g class="binding" data-row="2" data-col="1" data-action="X" transform="translate(226 436) rotate(0)">
-      <title>Base (2,1): X</title>
-      <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
-      <text class="main" x="0" y="7" style="font-size:21.0px">X</text>
+    <g class="binding" data-row="2" data-col="1" data-action="MT(X, RAlt)" transform="translate(226 436) rotate(0)">
+      <title>Base (2,1): MT(X, RAlt)</title>
+      <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#ecedff;stroke:#003497;stroke-width:1.7" />
+      <text class="main" x="0" y="1" style="font-size:21.0px">X</text>
+      <text class="sub" x="0" y="22" style="fill:#003497">hold: AltGr</text>
     </g>
     <g class="binding" data-row="2" data-col="2" data-action="C" transform="translate(306 412) rotate(0)">
       <title>Base (2,2): C</title>
@@ -171,10 +172,11 @@ text{font-family:"DejaVu Sans",sans-serif;fill:#000000;text-anchor:middle}
       <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
       <text class="main" x="0" y="7" style="font-size:21.0px">,</text>
     </g>
-    <g class="binding" data-row="2" data-col="8" data-action="Dot" transform="translate(1006 436) rotate(0)">
-      <title>Base (2,8): Dot</title>
-      <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
-      <text class="main" x="0" y="7" style="font-size:21.0px">.</text>
+    <g class="binding" data-row="2" data-col="8" data-action="MT(Dot, RAlt)" transform="translate(1006 436) rotate(0)">
+      <title>Base (2,8): MT(Dot, RAlt)</title>
+      <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" style="fill:#ecedff;stroke:#003497;stroke-width:1.7" />
+      <text class="main" x="0" y="1" style="font-size:21.0px">.</text>
+      <text class="sub" x="0" y="22" style="fill:#003497">hold: AltGr</text>
     </g>
     <g class="binding" data-row="2" data-col="9" data-action="Slash" transform="translate(1086 484) rotate(0)">
       <title>Base (2,9): Slash</title>
@@ -332,10 +334,10 @@ text{font-family:"DejaVu Sans",sans-serif;fill:#000000;text-anchor:middle}
       <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
       <text class="main" x="0" y="7" style="font-size:21.0px">—</text>
     </g>
-    <g class="binding" data-row="2" data-col="1" data-action="No" transform="translate(226 436) rotate(0)">
-      <title>Nav (2,1): No</title>
-      <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
-      <text class="main" x="0" y="7" style="font-size:21.0px">—</text>
+    <g class="binding" data-row="2" data-col="1" data-action="RAlt" transform="translate(226 436) rotate(0)">
+      <title>Nav (2,1): RAlt</title>
+      <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+      <text class="main" x="0" y="7" style="font-size:21.0px">AltGr</text>
     </g>
     <g class="binding" data-row="2" data-col="2" data-action="No" transform="translate(306 412) rotate(0)">
       <title>Nav (2,2): No</title>
@@ -523,10 +525,10 @@ text{font-family:"DejaVu Sans",sans-serif;fill:#000000;text-anchor:middle}
       <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
       <text class="main" x="0" y="7" style="font-size:21.0px">—</text>
     </g>
-    <g class="binding" data-row="2" data-col="1" data-action="No" transform="translate(226 436) rotate(0)">
-      <title>Mouse (2,1): No</title>
-      <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
-      <text class="main" x="0" y="7" style="font-size:21.0px">—</text>
+    <g class="binding" data-row="2" data-col="1" data-action="RAlt" transform="translate(226 436) rotate(0)">
+      <title>Mouse (2,1): RAlt</title>
+      <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+      <text class="main" x="0" y="7" style="font-size:21.0px">AltGr</text>
     </g>
     <g class="binding" data-row="2" data-col="2" data-action="No" transform="translate(306 412) rotate(0)">
       <title>Mouse (2,2): No</title>
@@ -711,10 +713,10 @@ text{font-family:"DejaVu Sans",sans-serif;fill:#000000;text-anchor:middle}
       <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
       <text class="main" x="0" y="7" style="font-size:21.0px">—</text>
     </g>
-    <g class="binding" data-row="2" data-col="1" data-action="No" transform="translate(226 436) rotate(0)">
-      <title>Media (2,1): No</title>
-      <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
-      <text class="main" x="0" y="7" style="font-size:21.0px">—</text>
+    <g class="binding" data-row="2" data-col="1" data-action="RAlt" transform="translate(226 436) rotate(0)">
+      <title>Media (2,1): RAlt</title>
+      <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+      <text class="main" x="0" y="7" style="font-size:21.0px">AltGr</text>
     </g>
     <g class="binding" data-row="2" data-col="2" data-action="No" transform="translate(306 412) rotate(0)">
       <title>Media (2,2): No</title>
@@ -884,8 +886,8 @@ text{font-family:"DejaVu Sans",sans-serif;fill:#000000;text-anchor:middle}
       <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
       <text class="main" x="0" y="7" style="font-size:21.0px">GUI</text>
     </g>
-    <g class="binding" data-row="1" data-col="8" data-action="RAlt" transform="translate(1006 364) rotate(0)">
-      <title>Num (1,8): RAlt</title>
+    <g class="binding" data-row="1" data-col="8" data-action="LAlt" transform="translate(1006 364) rotate(0)">
+      <title>Num (1,8): LAlt</title>
       <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
       <text class="main" x="0" y="7" style="font-size:21.0px">Alt</text>
     </g>
@@ -934,10 +936,10 @@ text{font-family:"DejaVu Sans",sans-serif;fill:#000000;text-anchor:middle}
       <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
       <text class="main" x="0" y="7" style="font-size:21.0px">—</text>
     </g>
-    <g class="binding" data-row="2" data-col="8" data-action="No" transform="translate(1006 436) rotate(0)">
-      <title>Num (2,8): No</title>
-      <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
-      <text class="main" x="0" y="7" style="font-size:21.0px">—</text>
+    <g class="binding" data-row="2" data-col="8" data-action="RAlt" transform="translate(1006 436) rotate(0)">
+      <title>Num (2,8): RAlt</title>
+      <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+      <text class="main" x="0" y="7" style="font-size:21.0px">AltGr</text>
     </g>
     <g class="binding" data-row="2" data-col="9" data-action="No" transform="translate(1086 484) rotate(0)">
       <title>Num (2,9): No</title>
@@ -1072,8 +1074,8 @@ text{font-family:"DejaVu Sans",sans-serif;fill:#000000;text-anchor:middle}
       <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
       <text class="main" x="0" y="7" style="font-size:21.0px">GUI</text>
     </g>
-    <g class="binding" data-row="1" data-col="8" data-action="RAlt" transform="translate(1006 364) rotate(0)">
-      <title>Sym (1,8): RAlt</title>
+    <g class="binding" data-row="1" data-col="8" data-action="LAlt" transform="translate(1006 364) rotate(0)">
+      <title>Sym (1,8): LAlt</title>
       <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
       <text class="main" x="0" y="7" style="font-size:21.0px">Alt</text>
     </g>
@@ -1122,10 +1124,10 @@ text{font-family:"DejaVu Sans",sans-serif;fill:#000000;text-anchor:middle}
       <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
       <text class="main" x="0" y="7" style="font-size:21.0px">—</text>
     </g>
-    <g class="binding" data-row="2" data-col="8" data-action="No" transform="translate(1006 436) rotate(0)">
-      <title>Sym (2,8): No</title>
-      <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
-      <text class="main" x="0" y="7" style="font-size:21.0px">—</text>
+    <g class="binding" data-row="2" data-col="8" data-action="RAlt" transform="translate(1006 436) rotate(0)">
+      <title>Sym (2,8): RAlt</title>
+      <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+      <text class="main" x="0" y="7" style="font-size:21.0px">AltGr</text>
     </g>
     <g class="binding" data-row="2" data-col="9" data-action="No" transform="translate(1086 484) rotate(0)">
       <title>Sym (2,9): No</title>
@@ -1260,8 +1262,8 @@ text{font-family:"DejaVu Sans",sans-serif;fill:#000000;text-anchor:middle}
       <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
       <text class="main" x="0" y="7" style="font-size:21.0px">GUI</text>
     </g>
-    <g class="binding" data-row="1" data-col="8" data-action="RAlt" transform="translate(1006 364) rotate(0)">
-      <title>Fun (1,8): RAlt</title>
+    <g class="binding" data-row="1" data-col="8" data-action="LAlt" transform="translate(1006 364) rotate(0)">
+      <title>Fun (1,8): LAlt</title>
       <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
       <text class="main" x="0" y="7" style="font-size:21.0px">Alt</text>
     </g>
@@ -1310,10 +1312,10 @@ text{font-family:"DejaVu Sans",sans-serif;fill:#000000;text-anchor:middle}
       <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
       <text class="main" x="0" y="7" style="font-size:21.0px">—</text>
     </g>
-    <g class="binding" data-row="2" data-col="8" data-action="No" transform="translate(1006 436) rotate(0)">
-      <title>Fun (2,8): No</title>
-      <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
-      <text class="main" x="0" y="7" style="font-size:21.0px">—</text>
+    <g class="binding" data-row="2" data-col="8" data-action="RAlt" transform="translate(1006 436) rotate(0)">
+      <title>Fun (2,8): RAlt</title>
+      <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
+      <text class="main" x="0" y="7" style="font-size:21.0px">AltGr</text>
     </g>
     <g class="binding" data-row="2" data-col="9" data-action="No" transform="translate(1086 484) rotate(0)">
       <title>Fun (2,9): No</title>

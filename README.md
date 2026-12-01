@@ -25,6 +25,14 @@ Home-row mods remain Shift on A/semicolon, Alt on S/L, GUI on D/K, and Ctrl on
 F/J. Sublayers put dedicated modifiers in those same positions on the supporting
 hand, and single-function keys on the opposite hand. There is no Tri layer.
 
+Ordinary Alt sends **LAlt on both hands**. AltGr sends **RAlt** separately:
+hold X or `.` on Base, or hold the matching layer thumb and use the same
+bottom-row ring-finger position on the supporting hand. Their Base taps
+remain X and `.`. This follows Miryoku's separation of Alt and AltGr while
+preserving the existing Shift/GUI/Ctrl order and left/right keycodes.
+For Linux TTY switching, hold right-outer Delete for Fun, hold J + L
+(RCtrl + LAlt), and tap X for F1 or C for F2.
+
 | Layer | Hold | Opposite-hand functions |
 |---|---|---|
 | Nav (1) | Left center / Enter | Clipboard, arrows, line/page movement, Caps Word |
@@ -61,7 +69,7 @@ on the **same hand** (Q on the left or P on the right). No single-tap reset.
 Clipboard follows the supplied portable Miryoku template: Shift+Insert paste,
 Ctrl+Insert copy, Shift+Delete cut, HID Undo, and raw HID Again/Redo. Application
 support varies; the Again macro avoids RMK's repeat-the-last-key behavior.
-Auto Shift, layer locks, extra alpha layers, bottom-row Alt mods, and unsupported
+Auto Shift, layer locks, extra alpha layers, and unsupported
 RGB controls are not included in this first experiment.
 
 Home-row modifiers use ordered tap/hold, 200 ms permissive hold, and
