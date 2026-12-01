@@ -1,3 +1,13 @@
+/// Clear the orphaned P0.19 wake source observed blocking REMAKE's matrix.
+pub fn clear_unused_gpio_wake() {
+    let port = embassy_nrf::pac::P0;
+    // Disable detection before clearing: an asserted SENSE condition prevents
+    // the latch from clearing and blocks new shared PORT detection edges.
+    port.pin_cnf(19)
+        .modify(|w| w.set_sense(embassy_nrf::pac::gpio::vals::Sense::Disabled));
+    port.latch().write(|w| w.0 = 1 << 19);
+}
+
 pub fn embassy_config() -> embassy_nrf::config::Config {
     let mut config = embassy_nrf::config::Config::default();
     config.lfclk_source = embassy_nrf::config::LfclkSource::ExternalXtal;

@@ -20,6 +20,7 @@ mod keyboard_peripheral {
     #[Override(chip_init)]
     fn chip_init() {
         use embassy_nrf::interrupt::InterruptExt;
+        crate::clock_config::clear_unused_gpio_wake();
         let p = embassy_nrf::init(crate::clock_config::embassy_config());
         let mpsl_p = nrf_sdc::mpsl::Peripherals::new(
             p.RTC0, p.TIMER0, p.TEMP, p.PPI_CH19, p.PPI_CH30, p.PPI_CH31,
