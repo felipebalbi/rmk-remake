@@ -81,7 +81,7 @@ same-hand tap filtering. Thumb layer-taps use 200 ms Normal mode without
 hand filtering. Flow-tap and quick-tap repeat are disabled.
 Ordered tap-hold is the default in the pinned head of
 [RMK PR #1347](https://github.com/rmk-rs/rmk/pull/1347)
-(`ca1dda5bd3fedd2804cd558f5e86e03a46c41c05`); the former
+(`2a3e3df52004262c79811a266483c4f9e0f17dce`); the former
 `buffered_tap_hold` Cargo feature and TOML switch are no longer present.
 
 ### Bluetooth profiles
