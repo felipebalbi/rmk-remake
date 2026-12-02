@@ -160,6 +160,13 @@ The existing task names produce `rmk-remake-central.uf2` and
 `rmk-remake-peripheral.uf2`. Put each controller into its UF2 bootloader and
 copy the matching image to its USB drive. Flash both halves after matrix changes.
 
+To enter the UF2 bootloader without a key binding, **quickly press the physical
+reset switch twice on the half you want to flash**. Connect that half with a USB
+data cable; its bootloader drive will appear. Only that controller enters the
+bootloader, so this also works when the other half is disconnected or already
+in its bootloader. The double-reset gesture is provided by the nice!nano's
+Adafruit nRF52 bootloader, independently of RMK.
+
 Back up custom Vial mappings before resetting a stored keymap to load the new
 defaults. Changes to the RMK revision or Cargo features can clear stored
 settings and bonds, requiring host and split re-pairing.
