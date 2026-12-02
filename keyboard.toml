@@ -36,7 +36,7 @@ Z             MT(X, RAlt) C            V             B       N       M          
 [[keymap.layer]]
 name = "Nav"
 keys = """
-TD(0)  No    No    No     No  Macro(0)        WM(Insert, LShift) WM(Insert, LCtrl) WM(Delete, LShift) Undo
+TD(0)  No    No    No     No  AcRedo          WM(Insert, LShift) WM(Insert, LCtrl) WM(Delete, LShift) Undo
 LShift LAlt  LGui  LCtrl  No  CapsWordToggle  Left               Down               Up                 Right
 No     RAlt  No    No     No  Insert          Home               PageDown           PageUp             End
              No    No     No  Backspace       Space              Delete
@@ -45,7 +45,7 @@ No     RAlt  No    No     No  Insert          Home               PageDown       
 [[keymap.layer]]
 name = "Mouse"
 keys = """
-TD(0)  No    No    No     No  Macro(0) WM(Insert, LShift) WM(Insert, LCtrl) WM(Delete, LShift) Undo
+TD(0)  No    No    No     No  AcRedo   WM(Insert, LShift) WM(Insert, LCtrl) WM(Delete, LShift) Undo
 LShift LAlt  LGui  LCtrl  No  No       MouseLeft          MouseDown          MouseUp            MouseRight
 No     RAlt  No    No     No  No       MouseWheelLeft     MouseWheelDown     MouseWheelUp       MouseWheelRight
              No    No     No  MouseBtn2 MouseBtn1         MouseBtn3
@@ -154,10 +154,6 @@ hold = "No"
 double_tap = "Bootloader"
 hold_after_tap = "No"
 profile = "BOOT"
-
-[behavior.macros]
-# A raw HID Again/Redo tap, not RMK's repeat-the-last-key action.
-macros = [{ operations = [{ operation = "tap", keycode = "Again" }] }]
 
 [split]
 connection = "ble"

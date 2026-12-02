@@ -253,8 +253,8 @@ svg{print-color-adjust:exact;-webkit-print-color-adjust:exact}</style>
         <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
         <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
       </g>
-      <g class="binding" data-row="0" data-col="5" data-action="Macro(0)" transform="translate(766 304) rotate(0)">
-        <title>Nav (0,5): Macro(0)</title>
+      <g class="binding" data-row="0" data-col="5" data-action="AcRedo" transform="translate(766 304) rotate(0)">
+        <title>Nav (0,5): AcRedo</title>
         <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
         <text class="main" x="0" y="7" style="font-size:22.45px">Redo</text>
       </g>
@@ -637,8 +637,8 @@ svg{print-color-adjust:exact;-webkit-print-color-adjust:exact}</style>
         <rect class="disabled" x="-36" y="-32" width="72" height="64" rx="8" />
         <text class="main" x="0" y="7" style="font-size:28.00px">—</text>
       </g>
-      <g class="binding" data-row="0" data-col="5" data-action="Macro(0)" transform="translate(766 304) rotate(0)">
-        <title>Mouse (0,5): Macro(0)</title>
+      <g class="binding" data-row="0" data-col="5" data-action="AcRedo" transform="translate(766 304) rotate(0)">
+        <title>Mouse (0,5): AcRedo</title>
         <rect class="key" x="-36" y="-32" width="72" height="64" rx="8" />
         <text class="main" x="0" y="7" style="font-size:22.45px">Redo</text>
       </g>

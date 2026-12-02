@@ -70,9 +70,10 @@ Sublayer `No` keys are disabled, not transparent to the alpha layer. Bootloader
 access follows Miryoku: hold any layer thumb and double-tap the top-row pinkie
 on the **same hand** (Q on the left or P on the right). No single-tap reset.
 
-Clipboard follows the supplied portable Miryoku template: Shift+Insert paste,
-Ctrl+Insert copy, Shift+Delete cut, HID Undo, and raw HID Again/Redo. Application
-support varies; the Again macro avoids RMK's repeat-the-last-key behavior.
+Clipboard uses Shift+Insert paste, Ctrl+Insert copy, Shift+Delete cut, HID Undo,
+and Consumer Control **AC Redo** (`AcRedo`, usage `0x0279`) on Nav and Mouse.
+This is the application's Redo command, not RMK's `Again` repeat-last-key action.
+Application support for dedicated Undo/Redo usages varies.
 Auto Shift, layer locks, extra alpha layers, and unsupported
 RGB controls are not included in this first experiment.
 

@@ -123,6 +123,60 @@ fn miryoku_thumb_selectors_and_repeat_keys_resolve_at_the_physical_positions() {
 }
 
 #[test]
+fn clipboard_redo_emits_consumer_ac_redo_on_nav_and_mouse() {
+    use rmk::{
+        config::{BehaviorConfig, PositionalConfig},
+        event::KeyboardEvent,
+        hid::Report,
+        keyboard::Keyboard,
+        keymap::{KeyMap, KeymapData},
+        types::{
+            action::{Action, KeyAction},
+            connection::UsbState,
+            keycode::{HidKeyCode, KeyCode},
+        },
+    };
+
+    let _lock = crate::tests::EVENT_LOCK.lock().unwrap();
+    let map = config().keymap().unwrap();
+    for layer in [1, 2] {
+        assert_eq!(
+            &map.keymap[layer][0][5..],
+            [
+                "AcRedo",
+                "WM(Insert, LShift)",
+                "WM(Insert, LCtrl)",
+                "WM(Delete, LShift)",
+                "Undo",
+            ]
+        );
+        let code: HidKeyCode = serde_json::from_value(serde_json::Value::String(
+            map.keymap[layer][0][5].clone(),
+        ))
+        .unwrap();
+        embassy_time::MockDriver::get().reset();
+        rmk::state::set_usb_state(UsbState::Configured);
+        rmk::channel::USB_REPORT_CHANNEL.clear();
+        let mut data = KeymapData::new([[[KeyAction::Single(Action::Key(KeyCode::Hid(code)))]]]);
+        let mut behavior = BehaviorConfig::default();
+        let positions = PositionalConfig::default();
+        let keymap = futures::executor::block_on(KeyMap::new(&mut data, &mut behavior, &positions));
+        let mut keyboard = Keyboard::new(&keymap);
+        for pressed in [true, false] {
+            futures::executor::block_on(keyboard.process_inner(KeyboardEvent::key(0, 0, pressed)));
+        }
+        let mut usages = Vec::new();
+        while let Ok(report) = rmk::channel::USB_REPORT_CHANNEL.try_receive() {
+            let Report::MediaKeyboardReport(report) = report else {
+                panic!("Redo must use Consumer Control, not a keyboard or repeat report");
+            };
+            usages.push(report.usage_id);
+        }
+        assert_eq!(usages, [0x0279, 0], "AC Redo press followed by release");
+    }
+}
+
+#[test]
 fn quote_pair_resolves_on_the_left_pinkie_without_losing_base_semicolon() {
     let map = config().keymap().unwrap();
     assert_eq!(map.keymap[4][1][0], "Quote");
